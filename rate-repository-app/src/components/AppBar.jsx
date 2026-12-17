@@ -1,6 +1,7 @@
-import {View, StyleSheet, Pressable, Text} from 'react-native';
+import {StyleSheet, View} from 'react-native';
 import Constants from 'expo-constants';
 import theme from "../theme";
+import {AppBarTab} from "./AppBarTab";
 
 const styles = StyleSheet.create({
     container: {
@@ -25,9 +26,7 @@ const handlePress = () => {
 const AppBar = () => {
     return (
         <View style={styles.container}>
-            <Pressable onPress={handlePress}>
-                <Text>I'm pressable!</Text>
-            </Pressable>
+            <AppBarTab text={'repositories'} onPress={handlePress}/>
         </View>
     );
 };

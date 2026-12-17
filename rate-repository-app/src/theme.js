@@ -1,9 +1,10 @@
 const theme = {
     colors: {
-        textPrimary: '#24292e',
-        textSecondary: '#586069',
-        primary: '#0366d6',
-        secondary: '#00bcd4',
+        textPrimary: 'rgb(36, 41, 46)',
+        textSecondary: 'rgb(88, 96, 105)',
+        primary: 'rgb(3, 102, 214)',
+        secondary: 'rgb(0, 188, 212)',
+        tab: 'rgb(0, 190, 255)',
     },
     fontSizes: {
         body: 14,

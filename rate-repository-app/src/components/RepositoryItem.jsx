@@ -1,4 +1,4 @@
-import {Text, View, StyleSheet} from "react-native";
+import {View, StyleSheet, Text} from "react-native";
 import theme from "../theme";
 
 export const RepositoryItem = ({item}) => {
@@ -13,7 +13,7 @@ export const RepositoryItem = ({item}) => {
             padding: 20,
         },
         title: {
-            fontWeight: 'bold',
+            fontWeight: theme.fontWeights.bold
         },
         text: {
             color: theme.colors.textPrimary,
@@ -22,7 +22,7 @@ export const RepositoryItem = ({item}) => {
 
     return (
         <View style={[styles.container]}>
-            <Text style={styles.title}>name: {item.fullName}</Text>
+            <Text style={styles.title}>name: {item.fullName} </Text>
             <Text style={styles.text}>description: {item.description}</Text>
             <Text style={styles.text}>language: {item.language}</Text>
             <Text style={styles.text}>forksCount: {item.forksCount}</Text>

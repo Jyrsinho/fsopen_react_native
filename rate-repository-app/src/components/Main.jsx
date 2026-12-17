@@ -1,14 +1,16 @@
 import Constants from 'expo-constants'
 import { Text, StyleSheet, View } from "react-native";
 import RepositoryList from "./RepositoryList";
+import theme from "../theme";
 
 const styles = StyleSheet.create({
     container: {
         marginTop: Constants.statusBarHeight,
         flex: 1,
+        backgroundColor: theme.colors.primary
     },
     header: {
-        fontSize: 32,
+        fontSize: theme.fontSizes.heading,
     }
 });
 

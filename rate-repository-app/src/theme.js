@@ -5,6 +5,7 @@ const theme = {
         primary: 'rgb(3, 102, 214)',
         secondary: 'rgb(0, 188, 212)',
         tab: 'rgb(0, 190, 255)',
+        tabTextColor: 'rgb(255,255,200)',
     },
     fontSizes: {
         body: 14,

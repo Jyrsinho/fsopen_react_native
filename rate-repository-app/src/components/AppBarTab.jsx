@@ -1,9 +1,10 @@
-import {Pressable, StyleSheet, Text} from "react-native";
+import {Pressable, StyleSheet } from "react-native";
+import Text from './Text'
 import theme from "../theme";
 
 const styles = StyleSheet.create({
     tab: {
-        color: theme.colors.textPrimary,
+        color: theme.colors.tabTextColor,
         fontSize: theme.fontSizes.body,
         fontFamily: theme.fonts.main,
         fontWeight: theme.fontWeights.bold,

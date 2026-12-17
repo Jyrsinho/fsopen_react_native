@@ -6,7 +6,6 @@ import AppBar from "./AppBar";
 
 const styles = StyleSheet.create({
     container: {
-        marginTop: Constants.statusBarHeight,
         flex: 1,
         justifyContent: "center",
         alignItems: "center",
@@ -15,7 +14,7 @@ const styles = StyleSheet.create({
     },
     header: {
         fontSize: theme.fontSizes.heading,
-
+        margin: 10
     }
 });
 

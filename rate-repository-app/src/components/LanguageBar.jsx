@@ -9,7 +9,7 @@ export function LanguageBar({language}) {
         container: {
             display: 'flex',
             flexDirection: 'row',
-            backgroundColor: theme.colors.tab,
+            backgroundColor: theme.colors.secondary,
             margin: 'auto',
             padding: 5,
         },

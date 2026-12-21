@@ -1,8 +1,9 @@
 import Constants from 'expo-constants'
-import { Text, StyleSheet, View } from "react-native";
+import {Text, StyleSheet, View} from "react-native";
 import RepositoryList from "./RepositoryList";
 import theme from "../theme";
 import AppBar from "./AppBar";
+import {NativeRouter} from "react-router-native";
 
 const styles = StyleSheet.create({
     container: {
@@ -23,7 +24,6 @@ const Main = () => {
     return (
         <View style={styles.container}>
             <AppBar/>
-            <Text style={styles.header}>Rate Repository Application</Text>
             <RepositoryList/>
         </View>
     )

@@ -15,7 +15,7 @@ export function AppBarTab({text, onPress}) {
 
     return (
         <Pressable onPress={onPress}>
-            <Text style={styles.tab}>{text}</Text>
+            <Text fontSize={'subHeading'} style={styles.tab}>{text}</Text>
         </Pressable>
     )
 }

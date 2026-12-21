@@ -7,16 +7,18 @@ export function RepositoryBasicInfo({fullName, description, ownerAvatarUrl}) {
         container: {
             display: 'flex',
             flexDirection: 'row',
+            width: '100%',
         },
         subContainer: {
             display: 'flex',
             flexDirection: 'column',
-            flex: 1
+            flexShrink: 1
         },
         avatar: {
             width: 66,
             height: 58,
-            margin: 10
+            margin: 10,
+            flex: 0
         },
         text: {
             margin: 5,

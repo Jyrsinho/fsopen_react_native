@@ -9,10 +9,18 @@ export function AdditionalInfoItem({label, value}) {
         }
     })
 
+    const formatValue = (value) => {
+        if (value < 1000) return value;
+
+        return `${(value / 1000).toFixed(1)}k`
+    }
+
+    const parsedValue = formatValue(value)
+
     return (
         <View style={styles.container}>
             <Text fontWeight={'bold'} fontSize={'subheading'}>{label}</Text>
-            <Text>{value}</Text>
+            <Text>{parsedValue}</Text>
         </View>
     )
 }

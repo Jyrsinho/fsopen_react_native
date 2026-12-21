@@ -3,7 +3,7 @@ import {Text, StyleSheet, View} from "react-native";
 import RepositoryList from "./RepositoryList";
 import theme from "../theme";
 import AppBar from "./AppBar";
-import {NativeRouter} from "react-router-native";
+import { Route, Routes, Navigate } from 'react-router-native';
 
 const styles = StyleSheet.create({
     container: {
@@ -24,7 +24,9 @@ const Main = () => {
     return (
         <View style={styles.container}>
             <AppBar/>
-            <RepositoryList/>
+            <Routes>
+                <RepositoryList/>
+            </Routes>
         </View>
     )
 }

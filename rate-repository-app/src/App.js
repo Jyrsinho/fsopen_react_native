@@ -5,7 +5,6 @@ import {NativeRouter} from "react-router-native";
 export default function App() {
     return (
         <>
-            <StatusBar style={"light"}/>
             <NativeRouter>
                 <Main/>
             </NativeRouter>

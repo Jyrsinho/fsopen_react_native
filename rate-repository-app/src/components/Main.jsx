@@ -5,12 +5,13 @@ import theme from "../theme";
 import AppBar from "./AppBar";
 import { Route, Routes, Navigate } from 'react-router-native';
 import SignIn from "./SignIn";
+import {StatusBar} from "expo-status-bar";
 
 const styles = StyleSheet.create({
     container: {
         width: '100%',
         flex: 1,
-        justifyContent: "center",
+        justifyContent: "flex-start",
         alignItems: "center",
         backgroundColor: theme.colors.primary,
 
@@ -24,6 +25,7 @@ const styles = StyleSheet.create({
 const Main = () => {
     return (
         <View style={styles.container}>
+            <StatusBar style={"light"}/>
             <AppBar/>
             <Routes>
                 <Route path={'/'} element={< RepositoryList/>}/>

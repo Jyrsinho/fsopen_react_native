@@ -2,6 +2,7 @@ import {StyleSheet, View} from 'react-native';
 import Constants from 'expo-constants';
 import theme from "../theme";
 import {AppBarTab} from "./AppBarTab";
+import {Link} from "react-router-native";
 
 const styles = StyleSheet.create({
     container: {
@@ -10,23 +11,26 @@ const styles = StyleSheet.create({
         backgroundColor: theme.colors.tab,
         width: '100%',
         display: 'flex',
-        justifyContent: 'flex-start',
+        flexDirection: 'row',
+        justifyContent: 'space-evenly',
         alignItems: 'center',
+        padding: 10,
         marginBottom: 5
     },
-    text:{
+    text: {
         color: theme.colors.textSecondary
     }
 });
 
-const handlePress = () => {
-    console.log('handling press')
-}
-
 const AppBar = () => {
     return (
         <View style={styles.container}>
-            <AppBarTab text={'repositories'} onPress={handlePress}/>
+            <Link to={'/repositories'}>
+                <AppBarTab text={'repositories'}/>
+            </Link>
+            <Link to={'/sign-in'}>
+                <AppBarTab text={'sign in'}/>
+            </Link>
         </View>
     );
 };

@@ -35,18 +35,6 @@ const AppBar = () => {
                 <Link style={styles.link} to={'/sign-in'}>
                     <AppBarTab text={'sign in'}/>
                 </Link>
-                <Link style={styles.link} to={'/sign-up'}>
-                    <AppBarTab text={'sign up'}/>
-                </Link>
-                <Link  style={styles.link} to={'/login'}>
-                    <AppBarTab text={'login'}/>
-                </Link>
-                <Link style={styles.link} to={'/register'}>
-                    <AppBarTab text={'login2'}/>
-                </Link>
-                <Link to={'/hello'}>
-                    <AppBarTab text={'hello'}/>
-                </Link>
             </ScrollView>
         </View>
     );

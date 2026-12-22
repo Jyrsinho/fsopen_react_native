@@ -1,6 +1,7 @@
-import {View, StyleSheet} from "react-native";
-import Text from './Text'
+import {View, StyleSheet, TextInput, Pressable, Button} from "react-native";
 import theme from "../theme";
+import {useFormik} from "formik";
+import Text from "../components/Text";
 
 const SignIn = () => {
 
@@ -8,13 +9,44 @@ const SignIn = () => {
             container: {
                 display: "flex",
                 backgroundColor: theme.colors.primary,
-            }
+            },
+            input: {
+                backgroundColor: 'white',
+                margin: 5
+            },
         }
     )
 
+    const initialValues = {
+        username: "",
+        password: "",
+    }
+
+    const formik = useFormik({
+        initialValues,
+        onSubmit: (values) => console.log(values)
+    })
+
     return (
         <View style={[styles.container]}>
-            <Text>Let's sign in here</Text>
+            <TextInput
+                style={styles.input}
+                placeholder={'username'}
+                value={formik.values.username}
+                onChangeText={formik.handleChange('username')}
+            />
+            <TextInput
+                style={styles.input}
+                secureTextEntry={true}
+                placeholder={'password'}
+                value={formik.values.password}
+                onChangeText={formik.handleChange('password')}
+            />
+            <Button
+                title="Sign In"
+                color={theme.colors.button}
+                onPress={() => formik.handleSubmit()}
+            />
         </View>
     )
 }

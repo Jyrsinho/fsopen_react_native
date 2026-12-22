@@ -7,6 +7,7 @@ const theme = {
         tertiary: 'rgb(255, 205, 255)',
         tab: 'rgb(0, 10, 0)',
         tabTextColor: 'rgb(255,255,200)',
+        button: 'rgb(200, 10, 150)',
     },
     fontSizes: {
         body: 14,

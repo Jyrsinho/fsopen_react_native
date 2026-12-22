@@ -8,11 +8,14 @@ const SignIn = () => {
     const styles = StyleSheet.create({
             container: {
                 display: "flex",
-                backgroundColor: theme.colors.primary,
+                flex: 1,
+                width: "100%",
+                backgroundColor: theme.colors.secondary,
             },
             input: {
                 backgroundColor: 'white',
-                margin: 5
+                margin: 5,
+                width: '50%',
             },
         }
     )

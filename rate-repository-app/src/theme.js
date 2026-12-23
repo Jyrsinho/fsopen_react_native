@@ -8,7 +8,7 @@ const theme = {
         tab: 'rgb(0, 10, 0)',
         tabTextColor: 'rgb(255,255,200)',
         button: 'rgb(200, 10, 150)',
-        errorText: 'rgb(255, 0, 0)',
+        error: 'rgb(255, 0, 0)',
     },
     fontSizes: {
         body: 14,

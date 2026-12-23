@@ -23,9 +23,15 @@ const SignIn = () => {
                 margin: 5,
                 width: '50%',
             },
+            errorInput: {
+                borderColor: theme.colors.error,
+                borderWidth: 1,
+                borderStyle: 'solid',
+            },
             error: {
-                color: theme.colors.errorText,
-        }
+                color: theme.colors.error,
+
+            }
         }
     )
 
@@ -37,30 +43,35 @@ const SignIn = () => {
     const formik = useFormik({
         initialValues,
         validationSchema,
-        onSubmit: (values) => console.log(values)
+        onSubmit: (values ) => {
+            console.log('calling onSubmit')
+            console.log(values)
+        }
     })
 
     return (
         <View style={[styles.container]}>
             <TextInput
-                style={styles.input}
+                style={[styles.input,!formik.errors.username ? styles.input : styles.input && styles.errorInput]}
                 placeholder={'username'}
                 value={formik.values.username}
                 onChangeText={formik.handleChange('username')}
                 onBlur={formik.handleBlur('username')}
             />
             {formik.touched.username && formik.errors && (
-            <Text style={styles.error}>{formik.errors.username}</Text>
+                <Text style={styles.error}>{formik.errors.username}</Text>
             )}
             <TextInput
-                style={styles.input}
+                style={[styles.input,!formik.errors.password ? styles.input : styles.input && styles.errorInput]}
                 secureTextEntry={true}
                 placeholder={'password'}
                 value={formik.values.password}
                 onChangeText={formik.handleChange('password')}
                 onBlur={formik.handleBlur('password')}
             />
-            <Text style={styles.error}>{formik.errors.password}</Text>
+            {formik.touched.password && formik.errors && (
+                <Text style={styles.error}>{formik.errors.password}</Text>
+            )}
             <Button
                 title="Sign In"
                 color={theme.colors.button}

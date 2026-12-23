@@ -14,6 +14,7 @@ const SignIn = () => {
     const styles = StyleSheet.create({
             container: {
                 display: "flex",
+                alignItems: "center",
                 flex: 1,
                 width: "100%",
                 backgroundColor: theme.colors.secondary,
@@ -30,7 +31,6 @@ const SignIn = () => {
             },
             error: {
                 color: theme.colors.error,
-
             }
         }
     )

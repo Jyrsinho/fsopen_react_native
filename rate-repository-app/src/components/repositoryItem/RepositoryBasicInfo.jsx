@@ -1,5 +1,5 @@
 import {Image, StyleSheet, View} from "react-native";
-import Text from "./Text";
+import Text from "../Text";
 
 export function RepositoryBasicInfo({fullName, description, ownerAvatarUrl}) {
 

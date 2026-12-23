@@ -1,6 +1,6 @@
 import {View, StyleSheet} from "react-native";
-import Text from './Text';
-import theme from "../theme";
+import Text from '../Text';
+import theme from "../../theme";
 
 export function LanguageBar({language}) {
     if (!language) return null;

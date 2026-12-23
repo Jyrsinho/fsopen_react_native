@@ -1,11 +1,11 @@
 import {StyleSheet, View} from "react-native";
-import Text from "./Text";
-import theme from "../theme";
+import Text from "../Text";
+import theme from "../../theme";
 import {RepositoryBasicInfo} from "./RepositoryBasicInfo";
 import {LanguageBar} from "./LanguageBar";
 import {RepositoryItemAdditionalInfo} from "./RepositoryItemAdditionalInfo";
 
-export const RepositoryItem = ({item}) => {
+export const Index = ({item}) => {
 
     const styles = StyleSheet.create({
         container: {

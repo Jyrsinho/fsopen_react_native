@@ -1,5 +1,5 @@
 import {StyleSheet, View} from "react-native";
-import Text from "./Text";
+import Text from "../Text";
 
 export function AdditionalInfoItem({label, value}) {
     const styles = StyleSheet.create({

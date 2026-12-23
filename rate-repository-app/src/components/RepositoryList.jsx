@@ -1,5 +1,5 @@
 import {FlatList,  StyleSheet, View} from 'react-native';
-import {RepositoryItem} from "./RepositoryItem";
+import {Index} from "./repositoryItem";
 import {useEffect, useState} from "react";
 import useRepositories from "../hooks/useRepositories";
 
@@ -30,7 +30,7 @@ const RepositoryList = () => {
             ItemSeparatorComponent={ItemSeparator}
             renderItem={({item}) => {
                 return (
-                    <RepositoryItem item={item}/>
+                    <Index item={item}/>
                 )
             }}
         />

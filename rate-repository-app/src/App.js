@@ -1,4 +1,3 @@
-import {StatusBar} from 'expo-status-bar';
 import Main from "./components/Main";
 import {NativeRouter} from "react-router-native";
 

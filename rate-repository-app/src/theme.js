@@ -2,6 +2,7 @@ const theme = {
     colors: {
         textPrimary: 'rgb(36, 41, 46)',
         textSecondary: 'rgb(88, 96, 105)',
+        textLight: 'rgb(240, 240, 245)',
         primary: 'rgb(3, 102, 214)',
         secondary: 'rgb(0, 188, 212)',
         tertiary: 'rgb(255, 205, 255)',

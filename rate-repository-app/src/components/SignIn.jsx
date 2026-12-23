@@ -1,4 +1,5 @@
-import {View, StyleSheet, TextInput, Pressable, Button} from "react-native";
+import {View, StyleSheet, TextInput} from "react-native";
+import MyButton from "./MyButton";
 import theme from "../theme";
 import {useFormik} from "formik";
 import Text from "../components/Text";
@@ -72,9 +73,8 @@ const SignIn = () => {
             {formik.touched.password && formik.errors && (
                 <Text style={styles.error}>{formik.errors.password}</Text>
             )}
-            <Button
-                title="Sign In"
-                color={theme.colors.button}
+            <MyButton
+                title={"Sign In"}
                 onPress={() => formik.handleSubmit()}
             />
         </View>
